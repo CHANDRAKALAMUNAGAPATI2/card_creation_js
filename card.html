@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .parent{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap:10px
+    }
+   #h{
+    text-align: center;
+    color:brown;
+    font-size: 40px;
+    margin: 20px;
+    text-shadow: 1px 1px black;
+    }
+
+    .child{
+        width:190px;
+        padding:10px;
+        margin:5px;
+        border-radius: 10px;
+        border:2px solid;
+        text-align: center;
+    }
+    .child h1{
+        color:brown;
+        font-size: 25px;
+        border-top: 0.3px rgb(200, 200, 200) solid ;
+        margin: 5px;
+    }
+    .child p{
+        color:navy;
+        margin: 5px;
+
+    }
+    .child button{
+        background-color: rgb(78, 185, 78);
+        display: block;
+        margin:10px auto;
+        padding: 5px;
+        color:white;
+        border-radius: 10px;
+
+    }
+</style>
+<body>
+    <h1 id="h">Products</h1>
+
+    <div class="parent" id="p">
+
+        
+    </div>
+    <script src="card.js"></script>
+</body>
+</html>
